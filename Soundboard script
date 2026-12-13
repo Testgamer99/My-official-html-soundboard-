@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Soundboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            text-align: center;
+            padding: 50px;
+        }
+        .soundboard-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .stop-btn {
+           background-color: #FF0000;
+        }
+
+        button {
+            background-color: #ffcc00;
+            border: none;
+            color: #121212;
+            padding: 20px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: transform 0.1s, background-color 0.2s;
+        }
+        button:hover {
+            background-color: #ffdb4d;
+            transform: scale(1.05);
+        }
+
+.stop-btn:hover { 
+  background-color: #8c0000; 
+  transform: scale(1.05); 
+}
+
+        button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🔥 Meme Soundboard 🔥</h1>
+    <p>Click a button to play a sound!</p>
+    <p>Made By MarkTheTuff</p>
+
+
+    <!-- Audio Elements with Unique IDs -->
+    <audio id="billnye" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/bill-nye-the-science-guy-intro-theme-song.mp3"></audio>
+
+    <audio id="franklin" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/franklin-ringtone.mp3"></audio>
+
+    <audio id="fah" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/fahhhhhhhhhhhhhhh.mp3"></audio>
+
+<audio id="airhorn" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/mlg-airhorn.mp3"></audio>
+
+<audio id="syfm" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/syfm-loud_xRTiPcw.mp3"></audio>
+
+<audio id="rblx kid" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/roblox-screaming-kid-140.mp3"></audio>
+
+<audio id="rizz" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/rizz-sound-effect.mp3"></audio>
+
+<audio id="ihateu" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/i-hate-you-guys-eric-cartman.mp3"></audio>
+
+<audio id="gofucurself" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/go-f-cl-yourself.mp3"></audio>
+
+<audio id="fart" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/perfect-fart.mp3"></audio>
+
+<audio id="vineboom" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/vine-boom.mp3"></audio>
+
+<audio id="loudvineboom" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/vine-boom-bass-boost-sound-effect.mp3"></audio>
+
+<audio id="tacobell" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/taco-bell-bong-sfx.mp3"></audio>
+
+<audio id="hothotrandy" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/hot-hot-hot-hot.mp3"></audio>
+
+<audio id="HEHEmj" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/michael-jackson-hee-hee.mp3"></audio>
+
+<audio id="babylaughing" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/baby-laughing-meme.mp3"></audio>
+
+<audio id="censorbeep" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/censor-beep-1.mp3"></audio>
+
+<audio id="yeskingteachme" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/yes-king-teach-me.mp3"></audio>
+
+<audio id="johnnytestwhip" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/johnny-test-whip-crack_1.mp3"></audio>
+
+<audio id="ohmygod" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/oh-my-god-meme.mp3"></audio>
+
+<audio id="gubbythis" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/gubby-this-gubby-that.mp3"></audio>
+
+<audio id="daddychill" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/daddyy-chill.mp3"></audio>
+
+<audio id="ak47" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/ak47-loud.mp3"></audio>
+
+<audio id="ak47" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/ak47-loud.mp3"></audio>
+
+<audio id="anklebreak" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/ankle-breaker_j3Df0TU.mp3"></audio>
+
+<audio id="asiangong" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/asian-gong-music.mp3"></audio>
+
+<audio id="gtawasted" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/gta-v-death-sound-effect-102.mp3"></audio>
+
+<audio id="rizzwalkidk" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/rizz-walk.mp3"></audio>
+
+<audio id="thetinggoes" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/the-ting-go.mp3"></audio>
+
+<audio id="thomasdank" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/thomas-the-dank-engine-sfm-music-video-audiotrimmer.mp3"></audio>
+
+<audio id="trollfacesmile" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/trollface-smile.mp3"></audio>
+
+<audio id="seetheshoes" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/you-see-the-shoes-hood-irony.mp3"></audio>
+
+<audio id="yarayara" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/yara-yara-phonk.mp3"></audio>
+
+<audio id="youareaidiot" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/you-are-an-idiot.mp3"></audio>
+
+<audio id="unclesam" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/uncle-samsonite.mp3"></audio>
+
+<audio id="susclapping" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/sus-clapping4.mp3"></audio>
+
+<audio id="massivefatty" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/massive-fatty-alert.mp3"></audio>
+
+<audio id="robloxhorror" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/do-not-open.mp3"></audio>
+
+<audio id="animewow" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/anime-wow-sound-effect.mp3"></audio>
+
+<audio id="animeahh" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/anime-ahh.mp3"></audio>
+
+<audio id="LOUDburp" src="https://raw.githubusercontent.com/Testgamer99/Soundboard-test/main/deg-deg-sussy.mp3"></audio>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- https://raw.githubusercontent.com -->
+
+<!-- End Of List -->
+
+<!-- Mute Button Script Thingy -->
+
+<button class="stop-btn" onclick="stopAllAudio()">Stop All Audio</button>
+
+<script>
+  function stopAllAudio() {
+    const allMedia = document.querySelectorAll('audio, video');
+    allMedia.forEach(media => {
+      media.pause();
+      media.currentTime = 0; // Resets playback to the start
+    });
+  }
+</script>
+
+
+    <!-- Soundboard Buttons -->
+    <div class="soundboard-grid">
+        <button onclick="playSound('billnye')">Billnye</button>
+        <button onclick="playSound('franklin')">Franklin</button>
+        <button onclick="playSound('fah')">FAHHH</button>
+<button onclick="playSound('airhorn')">Airhorn</button>
+ <button onclick="playSound('syfm')">SYFM</button>
+        <button onclick="playSound('rblx kid')">Roblox Kid</button>
+        <button onclick="playSound('rizz')">Rizz</button>
+<button onclick="playSound('ihateu')">I HATE YOU</button>
+<button onclick="playSound('gofucurself')">go f yourself</button>
+<button onclick="playSound('fart')">Fart</button>
+<button onclick="playSound('vineboom')">Vine Boom</button>
+<button onclick="playSound('loudvineboom')">LOUD Vine boom</button>
+<button onclick="playSound('tacobell')">Taco Bell Bong</button>
+<button onclick="playSound('hothotrandy')">Hot Hot Randy</button>
+<button onclick="playSound('HEHEmj')">HEE HEE</button>
+<button onclick="playSound('babylaughing')">Baby Laughing</button>
+<button onclick="playSound('censorbeep')">Censor Beep</button>
+<button onclick="playSound('yeskingteachme')">TEACH ME KING</button>
+<button onclick="playSound('johnnytestwhip')">Whip</button>
+<button onclick="playSound('ohmygod')">Oh My God</button>
+<button onclick="playSound('gubbythis')">Gubby This</button>
+<button onclick="playSound('daddychill')">Daddy Chill</button>
+<button onclick="playSound('ak47')">AK47</button>
+<button onclick="playSound('anklebreak')">Ankle Break</button>
+<button onclick="playSound('asiangong')">Asian Gong</button>
+<button onclick="playSound('gtawasted')">GTA Wasted</button>
+<button onclick="playSound('rizzwalkidk')">Rizz Walk</button>
+<button onclick="playSound('thetinggoes')">The Ting Goes</button>
+<button onclick="playSound('thomasdank')">Thomas The Dank Engine</button>
+<button onclick="playSound('trollfacesmile')">Troll Face Suspense</button>
+<button onclick="playSound('seetheshoes')">See The Shoes</button>
+<button onclick="playSound('yarayara')">Yara Yara</button>
+<button onclick="playSound('youareaidiot')">You Are An Idiot</button>
+<button onclick="playSound('unclesam')">Uncle Samsonite</button>
+<button onclick="playSound('susclapping')">Sussy Clapping</button>
+<button onclick="playSound('massivefatty')">Massive Fatty</button>
+<button onclick="playSound('robloxhorror')">Roblox Horror</button>
+<button onclick="playSound('animewow')">Anime WOW</button>
+<button onclick="playSound('animeahh')">Anime Ahh</button>
+<button onclick="playSound('LOUDburp')">Loud Burp</button>
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+    <script>
+        function playSound(soundId) {
+            const audio = document.getElementById(soundId);
+            audio.currentTime = 0; // Rewind to the start so it can spam quickly
+            audio.play();
+        }
+    </script>
+
+
+</body>
+</html>
